@@ -1,0 +1,31 @@
+{
+    "simples": "Olá Mundo!",
+
+    "aluno":{
+        "nome": "Ana",
+        "idade": 18,
+        "curso": "DS" 
+    },
+
+    "listadeAlunos": [
+        {"nome": "Rafaela", "idade": 17},
+        {"nome": "Susany", "idade": 18}
+    ],
+    
+    "objetoDentroObjeto":{
+        "nome": "Daniely",
+        "curso": {
+            "nome": "Desenvolvimento de sistemas",
+            "periodo": "Noturno"
+        }
+    },
+
+    "listaDentrodeObjetos":{
+        "turma": "3º B DS",
+        "alunos": [
+           {"nome": "Ana", "idade": 17},
+            {"nome": "Danielly", "idade": 17},
+            {"nome": "Susany", "idade": 17}
+        ]
+    }
+}

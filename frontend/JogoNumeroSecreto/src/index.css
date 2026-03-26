@@ -1,0 +1,12 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+body{
+   background: linear-gradient(#4114b3 0%, #7916e3 33%, #680bcb 66%, #01080E 100% );
+  background-attachment: fixed;
+  padding: 5%;
+}
